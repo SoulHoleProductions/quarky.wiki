@@ -1,4 +1,6 @@
-# Quarky Mobile App
+# The Quarky solution architecture and components
+
+## Quarky Mobile App
 * Ionic Framework v1
 * iOS and Android phones and tablets
 
@@ -10,23 +12,23 @@
 * Google analytics: app instrumented to capture usage metrics
 * Pushwoosh: used to receive push notifications
 
-# Quarky public website: [https://quarkyapp.com/](https://quarkyapp.com/)
+## Quarky public website: [https://quarkyapp.com/](https://quarkyapp.com/)
 Wordpress theme hosted on godaddy
 Quarky dashboard for authors
 * secured access, integrated with Auth0
 * Enables authors to create articles and associated media
 * Exposes a REST API for access to data
 
-# q-api website for authors: https://q-api.mybluemix.net
+## q-api website for authors: https://q-api.mybluemix.net
 * Auth0 secured site to manage Places and Taxonomy data 
 * Angular UI Bootstrap
 * Uses our backend REST API, q-api to manage the data
 
-# Cloud hosted REST APIs
+## Cloud hosted REST APIs
 * q-api backend: is custom REST API using loopback (node.js) hosted on ibm bluemix (Cloud Foundry) with a postgres database with GIS hosted on compose.io
 * Wordpress REST API: provides API access to Articles
 
-# Cloud Services
+## Cloud Services
 
 1. Authentication: Auth0 is our user store and auth services including social identity
 1. Geolocation: Google Geolocation data and lookup services 
